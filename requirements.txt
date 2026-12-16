@@ -1,1 +1,6 @@
-
+PyTorch: 2.14.1+cu130
+Transformers: 5.24.1
+Datasets: 5.0.1
+PEFT: 0.22.0
+CUDA available: True
+Tesla T4
